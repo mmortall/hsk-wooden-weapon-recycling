@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RecipeDef>
+    <defName>HSKWWR_SimpleFirewood</defName>
+    <label>chop clubs and simple bows into firewood</label>
+    <description>Recycle one of the eligible weapons to produce 3 firewood.</description>
+    <jobString>Chopping weapon into firewood.</jobString>
+    <workAmount>140</workAmount>
+    <workSpeedStat>SmithingSpeed</workSpeedStat>
+    <effectWorking>MakeWoodPlanks_Hand</effectWorking>
+    <soundWorking>Recipe_MakeWoodPlanks_Hand</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <workSkillLearnFactor>0.25</workSkillLearnFactor>
+    <researchPrerequisite>Craft_0</researchPrerequisite>
+    <recipeUsers>
+      <li>TableSawmillHand</li>
+    </recipeUsers>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>MeleeWeapon_Club</li>
+            <li>Bow_Short</li>
+            <li>Bow_Recurve</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>MeleeWeapon_Club</li>
+        <li>Bow_Short</li>
+        <li>Bow_Recurve</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <defaultIngredientFilter>
+      <thingDefs>
+        <li>MeleeWeapon_Club</li>
+        <li>Bow_Short</li>
+        <li>Bow_Recurve</li>
+      </thingDefs>
+      <specialFiltersToDisallow>
+        <li MayRequire="xeonovadan.rimworldfavourites">RimworldFavourites_AllowFavourited</li>
+      </specialFiltersToDisallow>
+    </defaultIngredientFilter>
+    <products>
+      <Kindling>3</Kindling>
+    </products>
+  </RecipeDef>
+  <RecipeDef>
+    <defName>HSKWWR_SimpleCharcoal</defName>
+    <label>char clubs and simple bows into charcoal</label>
+    <description>Recycle one of the eligible weapons to produce 1 charcoal.</description>
+    <jobString>Charring weapon into charcoal.</jobString>
+    <workAmount>280</workAmount>
+    <workSpeedStat>SmeltingSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Smelt</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <workSkillLearnFactor>0.25</workSkillLearnFactor>
+    <researchPrerequisite>Craft_B1</researchPrerequisite>
+    <recipeUsers>
+      <li>Kiln</li>
+    </recipeUsers>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>MeleeWeapon_Club</li>
+            <li>Bow_Short</li>
+            <li>Bow_Recurve</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>MeleeWeapon_Club</li>
+        <li>Bow_Short</li>
+        <li>Bow_Recurve</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <defaultIngredientFilter>
+      <thingDefs>
+        <li>MeleeWeapon_Club</li>
+        <li>Bow_Short</li>
+        <li>Bow_Recurve</li>
+      </thingDefs>
+      <specialFiltersToDisallow>
+        <li MayRequire="xeonovadan.rimworldfavourites">RimworldFavourites_AllowFavourited</li>
+      </specialFiltersToDisallow>
+    </defaultIngredientFilter>
+    <products>
+      <Charcoal>1</Charcoal>
+    </products>
+  </RecipeDef>
+  <RecipeDef>
+    <defName>HSKWWR_GreatbowFirewood</defName>
+    <label>chop greatbows into firewood</label>
+    <description>Recycle one of the eligible weapons to produce 4 firewood. Salvages 1 primitive component.</description>
+    <jobString>Chopping weapon into firewood.</jobString>
+    <workAmount>180</workAmount>
+    <workSpeedStat>SmithingSpeed</workSpeedStat>
+    <effectWorking>MakeWoodPlanks_Hand</effectWorking>
+    <soundWorking>Recipe_MakeWoodPlanks_Hand</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <workSkillLearnFactor>0.25</workSkillLearnFactor>
+    <researchPrerequisite>Craft_0</researchPrerequisite>
+    <recipeUsers>
+      <li>TableSawmillHand</li>
+    </recipeUsers>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Bow_Great</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Bow_Great</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <defaultIngredientFilter>
+      <thingDefs>
+        <li>Bow_Great</li>
+      </thingDefs>
+      <specialFiltersToDisallow>
+        <li MayRequire="xeonovadan.rimworldfavourites">RimworldFavourites_AllowFavourited</li>
+      </specialFiltersToDisallow>
+    </defaultIngredientFilter>
+    <products>
+      <Kindling>4</Kindling>
+      <ComponentMedieval>1</ComponentMedieval>
+    </products>
+  </RecipeDef>
+  <RecipeDef>
+    <defName>HSKWWR_GreatbowCharcoal</defName>
+    <label>char greatbows into charcoal</label>
+    <description>Recycle one of the eligible weapons to produce 2 charcoal. Salvages 1 primitive component.</description>
+    <jobString>Charring weapon into charcoal.</jobString>
+    <workAmount>320</workAmount>
+    <workSpeedStat>SmeltingSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Smelt</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <workSkillLearnFactor>0.25</workSkillLearnFactor>
+    <researchPrerequisite>Craft_B1</researchPrerequisite>
+    <recipeUsers>
+      <li>Kiln</li>
+    </recipeUsers>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Bow_Great</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Bow_Great</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <defaultIngredientFilter>
+      <thingDefs>
+        <li>Bow_Great</li>
+      </thingDefs>
+      <specialFiltersToDisallow>
+        <li MayRequire="xeonovadan.rimworldfavourites">RimworldFavourites_AllowFavourited</li>
+      </specialFiltersToDisallow>
+    </defaultIngredientFilter>
+    <products>
+      <Charcoal>2</Charcoal>
+      <ComponentMedieval>1</ComponentMedieval>
+    </products>
+  </RecipeDef>
+  <RecipeDef>
+    <defName>HSKWWR_CrossbowFirewood</defName>
+    <label>chop crossbows into firewood</label>
+    <description>Recycle one of the eligible weapons to produce 4 firewood. Salvages 1 primitive component. Salvages 1 industrial component.</description>
+    <jobString>Chopping weapon into firewood.</jobString>
+    <workAmount>180</workAmount>
+    <workSpeedStat>SmithingSpeed</workSpeedStat>
+    <effectWorking>MakeWoodPlanks_Hand</effectWorking>
+    <soundWorking>Recipe_MakeWoodPlanks_Hand</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <workSkillLearnFactor>0.25</workSkillLearnFactor>
+    <researchPrerequisite>Craft_0</researchPrerequisite>
+    <recipeUsers>
+      <li>TableSawmillHand</li>
+    </recipeUsers>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Crossbow</li>
+            <li>Arbalest</li>
+            <li>Norbal_Scorpion</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Crossbow</li>
+        <li>Arbalest</li>
+        <li>Norbal_Scorpion</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <defaultIngredientFilter>
+      <thingDefs>
+        <li>Crossbow</li>
+        <li>Arbalest</li>
+        <li>Norbal_Scorpion</li>
+      </thingDefs>
+      <specialFiltersToDisallow>
+        <li MayRequire="xeonovadan.rimworldfavourites">RimworldFavourites_AllowFavourited</li>
+      </specialFiltersToDisallow>
+    </defaultIngredientFilter>
+    <products>
+      <Kindling>4</Kindling>
+      <ComponentMedieval>1</ComponentMedieval>
+      <ComponentIndustrial>1</ComponentIndustrial>
+    </products>
+  </RecipeDef>
+  <RecipeDef>
+    <defName>HSKWWR_CrossbowCharcoal</defName>
+    <label>char crossbows into charcoal</label>
+    <description>Recycle one of the eligible weapons to produce 2 charcoal. Salvages 1 primitive component. Salvages 1 industrial component.</description>
+    <jobString>Charring weapon into charcoal.</jobString>
+    <workAmount>320</workAmount>
+    <workSpeedStat>SmeltingSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Smelt</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <workSkillLearnFactor>0.25</workSkillLearnFactor>
+    <researchPrerequisite>Craft_B1</researchPrerequisite>
+    <recipeUsers>
+      <li>Kiln</li>
+    </recipeUsers>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Crossbow</li>
+            <li>Arbalest</li>
+            <li>Norbal_Scorpion</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Crossbow</li>
+        <li>Arbalest</li>
+        <li>Norbal_Scorpion</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <defaultIngredientFilter>
+      <thingDefs>
+        <li>Crossbow</li>
+        <li>Arbalest</li>
+        <li>Norbal_Scorpion</li>
+      </thingDefs>
+      <specialFiltersToDisallow>
+        <li MayRequire="xeonovadan.rimworldfavourites">RimworldFavourites_AllowFavourited</li>
+      </specialFiltersToDisallow>
+    </defaultIngredientFilter>
+    <products>
+      <Charcoal>2</Charcoal>
+      <ComponentMedieval>1</ComponentMedieval>
+      <ComponentIndustrial>1</ComponentIndustrial>
+    </products>
+  </RecipeDef>
+</Defs>

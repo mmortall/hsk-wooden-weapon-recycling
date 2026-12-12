@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName='MeleeWeapon_Spear']/smeltProducts/Kindling</xpath>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName='MeleeWeapon_Spear']/smeltProducts</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName='MeleeWeapon_Spear']/smeltProducts</xpath>
+        <value>
+          <Kindling>2</Kindling>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName='MeleeWeapon_Spear']</xpath>
+        <value>
+          <smeltProducts>
+            <Kindling>2</Kindling>
+          </smeltProducts>
+        </value>
+      </nomatch>
+    </nomatch>
+  </Operation>
+</Patch>
