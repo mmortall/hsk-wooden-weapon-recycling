@@ -185,7 +185,7 @@
   <RecipeDef>
     <defName>HSKWWR_CrossbowFirewood</defName>
     <label>chop crossbows into firewood</label>
-    <description>Recycle one of the eligible weapons to produce 4 firewood. Salvages 1 primitive component. Salvages 1 industrial component.</description>
+    <description>Recycle one of the eligible weapons to produce 4 firewood. Salvages 1 primitive component. Also salvages 1 industrial component if crafting each supported crossbow requires at least 2 industrial components.</description>
     <jobString>Chopping weapon into firewood.</jobString>
     <workAmount>180</workAmount>
     <workSpeedStat>SmithingSpeed</workSpeedStat>
@@ -229,13 +229,12 @@
     <products>
       <Kindling>4</Kindling>
       <ComponentMedieval>1</ComponentMedieval>
-      <ComponentIndustrial>1</ComponentIndustrial>
     </products>
   </RecipeDef>
   <RecipeDef>
     <defName>HSKWWR_CrossbowCharcoal</defName>
     <label>char crossbows into charcoal</label>
-    <description>Recycle one of the eligible weapons to produce 2 charcoal. Salvages 1 primitive component. Salvages 1 industrial component.</description>
+    <description>Recycle one of the eligible weapons to produce 2 charcoal. Salvages 1 primitive component. Also salvages 1 industrial component if crafting each supported crossbow requires at least 2 industrial components.</description>
     <jobString>Charring weapon into charcoal.</jobString>
     <workAmount>320</workAmount>
     <workSpeedStat>SmeltingSpeed</workSpeedStat>
@@ -279,7 +278,6 @@
     <products>
       <Charcoal>2</Charcoal>
       <ComponentMedieval>1</ComponentMedieval>
-      <ComponentIndustrial>1</ComponentIndustrial>
     </products>
   </RecipeDef>
 </Defs>

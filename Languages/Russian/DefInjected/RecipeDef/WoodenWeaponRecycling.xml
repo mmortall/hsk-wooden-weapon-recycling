@@ -13,9 +13,9 @@
   <HSKWWR_GreatbowCharcoal.description>Перерабатывает большие луки. Выход — 2 ед. топлива (древесный уголь). Возвращает 1 примитивный компонент.</HSKWWR_GreatbowCharcoal.description>
   <HSKWWR_GreatbowCharcoal.jobString>Пережигает оружие в древесный уголь.</HSKWWR_GreatbowCharcoal.jobString>
   <HSKWWR_CrossbowFirewood.label>Получить дрова (арбалет)</HSKWWR_CrossbowFirewood.label>
-  <HSKWWR_CrossbowFirewood.description>Перерабатывает арбалеты. Выход — 4 ед. топлива (дрова). Возвращает 1 примитивный компонент. Возвращает 1 промышленный компонент.</HSKWWR_CrossbowFirewood.description>
+  <HSKWWR_CrossbowFirewood.description>Перерабатывает арбалеты. Выход — 4 ед. топлива (дрова). Возвращает 1 примитивный компонент. Дополнительно возвращает 1 промышленный компонент, если для изготовления каждого из трёх арбалетов нужно хотя бы 2 промышленных компонента.</HSKWWR_CrossbowFirewood.description>
   <HSKWWR_CrossbowFirewood.jobString>Разбирает оружие на дрова.</HSKWWR_CrossbowFirewood.jobString>
   <HSKWWR_CrossbowCharcoal.label>Получить древесный уголь (арбалет)</HSKWWR_CrossbowCharcoal.label>
-  <HSKWWR_CrossbowCharcoal.description>Перерабатывает арбалеты. Выход — 2 ед. топлива (древесный уголь). Возвращает 1 примитивный компонент. Возвращает 1 промышленный компонент.</HSKWWR_CrossbowCharcoal.description>
+  <HSKWWR_CrossbowCharcoal.description>Перерабатывает арбалеты. Выход — 2 ед. топлива (древесный уголь). Возвращает 1 примитивный компонент. Дополнительно возвращает 1 промышленный компонент, если для изготовления каждого из трёх арбалетов нужно хотя бы 2 промышленных компонента.</HSKWWR_CrossbowCharcoal.description>
   <HSKWWR_CrossbowCharcoal.jobString>Пережигает оружие в древесный уголь.</HSKWWR_CrossbowCharcoal.jobString>
 </LanguageData>

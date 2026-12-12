@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName='Crossbow']/costList/ComponentIndustrial &gt; 1 and ThingDef[defName='Arbalest']/costList/ComponentIndustrial &gt; 1 and ThingDef[defName='Norbal_Scorpion']/costList/ComponentIndustrial &gt; 1 and RecipeDef[defName='HSKWWR_CrossbowFirewood' or defName='HSKWWR_CrossbowCharcoal']/products[not(ComponentIndustrial)]]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/RecipeDef[defName='HSKWWR_CrossbowFirewood' or defName='HSKWWR_CrossbowCharcoal']/products[not(ComponentIndustrial)]</xpath>
+      <value>
+        <ComponentIndustrial>1</ComponentIndustrial>
+      </value>
+    </match>
+  </Operation>
+</Patch>

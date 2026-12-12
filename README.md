@@ -18,7 +18,9 @@ The hand sawmill unlocks firewood orders with HSK research `Craft_0`. The kiln u
 | --- | --- | --- |
 | Club, short bow, recurve bow | 3 firewood or 1 charcoal | |
 | Greatbow | 4 firewood or 2 charcoal | 1 primitive component |
-| Crossbow, arbalest, Scorpion crossbow | 4 firewood or 2 charcoal | 1 primitive and 1 industrial component |
+| Crossbow, arbalest, Scorpion crossbow | 4 firewood or 2 charcoal | 1 primitive component, with conditional industrial salvage |
+
+Crossbow recycling also returns 1 industrial component when each of the three supported crossbow models costs more than one industrial component to craft. HSK More Balance can add these costs.
 
 HSK determines the materials each weapon can be made from. Supported weapon models work with their allowed wood variants, including bamboo and redwood.
 
@@ -26,7 +28,7 @@ For spears, use the standard HSK weapon-smelting order. It retains HSK's recover
 
 ## In-game validation
 
-Tested on RimWorld 1.7.5028 rev893 with HSK in a separate Russian-language save. All six woodworking orders completed. A bamboo short bow yielded 1 charcoal. A redwood crossbow yielded 4 firewood and both components. Two intact copper spears yielded 4 copper and 1 firewood each. A spear at half condition yielded 2 copper and 1 firewood.
+Version 1.1.0 was tested on RimWorld 1.7.5028 rev893 with HSK in a separate Russian-language save. All six woodworking orders completed. A bamboo short bow yielded 1 charcoal. A redwood crossbow yielded 4 firewood and both components in a profile with HSK More Balance. Two intact copper spears yielded 4 copper and 1 firewood each. A spear at half condition yielded 2 copper and 1 firewood. For 1.1.1, the industrial salvage condition was checked against base and modified crafting costs using XML fixtures.
 
 ## Credits
 
