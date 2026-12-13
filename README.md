@@ -1,5 +1,7 @@
 # Wooden Weapon Recycling (HSK)
 
+[Описание и установка на русском](README.ru.md)
+
 A standalone XML add-on for RimWorld 1.7 with Hardcore SK. It adds recycling orders for selected wooden weapons and recovers firewood when HSK smelts a spear.
 
 ## Install
