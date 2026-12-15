@@ -18,4 +18,16 @@
   <HSKWWR_CrossbowCharcoal.label>Получить древесный уголь (арбалет)</HSKWWR_CrossbowCharcoal.label>
   <HSKWWR_CrossbowCharcoal.description>Перерабатывает арбалеты. Выход — 2 ед. топлива (древесный уголь). Возвращает 1 примитивный компонент. Дополнительно возвращает 1 промышленный компонент, если для изготовления каждого из трёх арбалетов нужно хотя бы 2 промышленных компонента.</HSKWWR_CrossbowCharcoal.description>
   <HSKWWR_CrossbowCharcoal.jobString>Пережигает оружие в древесный уголь.</HSKWWR_CrossbowCharcoal.jobString>
+  <HSKWWR_TribalShieldFirewood.label>Получить дрова (грубый щит)</HSKWWR_TribalShieldFirewood.label>
+  <HSKWWR_TribalShieldFirewood.description>Перерабатывает деревянные щиты (грубый щит). Выход — 2 ед. топлива (дрова).</HSKWWR_TribalShieldFirewood.description>
+  <HSKWWR_TribalShieldFirewood.jobString>Разбирает щит на дрова.</HSKWWR_TribalShieldFirewood.jobString>
+  <HSKWWR_TribalShieldCharcoal.label>Получить древесный уголь (грубый щит)</HSKWWR_TribalShieldCharcoal.label>
+  <HSKWWR_TribalShieldCharcoal.description>Перерабатывает деревянные щиты (грубый щит). Выход — 1 ед. топлива (древесный уголь).</HSKWWR_TribalShieldCharcoal.description>
+  <HSKWWR_TribalShieldCharcoal.jobString>Пережигает щит в древесный уголь.</HSKWWR_TribalShieldCharcoal.jobString>
+  <HSKWWR_KiteShieldFirewood.label>Получить дрова (каплевидный щит)</HSKWWR_KiteShieldFirewood.label>
+  <HSKWWR_KiteShieldFirewood.description>Перерабатывает деревянные щиты (каплевидный щит). Выход — 4 ед. топлива (дрова).</HSKWWR_KiteShieldFirewood.description>
+  <HSKWWR_KiteShieldFirewood.jobString>Разбирает щит на дрова.</HSKWWR_KiteShieldFirewood.jobString>
+  <HSKWWR_KiteShieldCharcoal.label>Получить древесный уголь (каплевидный щит)</HSKWWR_KiteShieldCharcoal.label>
+  <HSKWWR_KiteShieldCharcoal.description>Перерабатывает деревянные щиты (каплевидный щит). Выход — 2 ед. топлива (древесный уголь).</HSKWWR_KiteShieldCharcoal.description>
+  <HSKWWR_KiteShieldCharcoal.jobString>Пережигает щит в древесный уголь.</HSKWWR_KiteShieldCharcoal.jobString>
 </LanguageData>

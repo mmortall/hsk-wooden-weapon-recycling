@@ -21,6 +21,8 @@ The hand sawmill unlocks firewood orders with HSK research `Craft_0`. The kiln u
 | Club, short bow, recurve bow | 3 firewood or 1 charcoal | |
 | Greatbow | 4 firewood or 2 charcoal | 1 primitive component |
 | Crossbow, arbalest, Scorpion crossbow | 4 firewood or 2 charcoal | 1 primitive component, with conditional industrial salvage |
+| Crude shield | 2 firewood or 1 charcoal | |
+| Kite shield | 4 firewood or 2 charcoal | |
 
 Crossbow recycling also returns 1 industrial component when each of the three supported crossbow models costs more than one industrial component to craft. HSK More Balance can add these costs.
 

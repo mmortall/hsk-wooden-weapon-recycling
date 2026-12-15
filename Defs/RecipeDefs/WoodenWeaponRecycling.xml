@@ -280,4 +280,172 @@
       <ComponentMedieval>1</ComponentMedieval>
     </products>
   </RecipeDef>
+  <RecipeDef>
+    <defName>HSKWWR_TribalShieldFirewood</defName>
+    <label>chop crude shields into firewood</label>
+    <description>Recycle one of the eligible shields to produce 2 firewood.</description>
+    <jobString>Chopping shield into firewood.</jobString>
+    <workAmount>140</workAmount>
+    <workSpeedStat>SmithingSpeed</workSpeedStat>
+    <effectWorking>MakeWoodPlanks_Hand</effectWorking>
+    <soundWorking>Recipe_MakeWoodPlanks_Hand</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <workSkillLearnFactor>0.25</workSkillLearnFactor>
+    <researchPrerequisite>Craft_0</researchPrerequisite>
+    <recipeUsers>
+      <li>TableSawmillHand</li>
+    </recipeUsers>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Shield_Tribal</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Shield_Tribal</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <defaultIngredientFilter>
+      <thingDefs>
+        <li>Shield_Tribal</li>
+      </thingDefs>
+      <specialFiltersToDisallow>
+        <li MayRequire="xeonovadan.rimworldfavourites">RimworldFavourites_AllowFavourited</li>
+      </specialFiltersToDisallow>
+    </defaultIngredientFilter>
+    <products>
+      <Kindling>2</Kindling>
+    </products>
+  </RecipeDef>
+  <RecipeDef>
+    <defName>HSKWWR_TribalShieldCharcoal</defName>
+    <label>char crude shields into charcoal</label>
+    <description>Recycle one of the eligible shields to produce 1 charcoal.</description>
+    <jobString>Charring shield into charcoal.</jobString>
+    <workAmount>280</workAmount>
+    <workSpeedStat>SmeltingSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Smelt</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <workSkillLearnFactor>0.25</workSkillLearnFactor>
+    <researchPrerequisite>Craft_B1</researchPrerequisite>
+    <recipeUsers>
+      <li>Kiln</li>
+    </recipeUsers>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Shield_Tribal</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Shield_Tribal</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <defaultIngredientFilter>
+      <thingDefs>
+        <li>Shield_Tribal</li>
+      </thingDefs>
+      <specialFiltersToDisallow>
+        <li MayRequire="xeonovadan.rimworldfavourites">RimworldFavourites_AllowFavourited</li>
+      </specialFiltersToDisallow>
+    </defaultIngredientFilter>
+    <products>
+      <Charcoal>1</Charcoal>
+    </products>
+  </RecipeDef>
+  <RecipeDef>
+    <defName>HSKWWR_KiteShieldFirewood</defName>
+    <label>chop kite shields into firewood</label>
+    <description>Recycle one of the eligible shields to produce 4 firewood.</description>
+    <jobString>Chopping shield into firewood.</jobString>
+    <workAmount>180</workAmount>
+    <workSpeedStat>SmithingSpeed</workSpeedStat>
+    <effectWorking>MakeWoodPlanks_Hand</effectWorking>
+    <soundWorking>Recipe_MakeWoodPlanks_Hand</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <workSkillLearnFactor>0.25</workSkillLearnFactor>
+    <researchPrerequisite>Craft_0</researchPrerequisite>
+    <recipeUsers>
+      <li>TableSawmillHand</li>
+    </recipeUsers>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Shield_Kite</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Shield_Kite</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <defaultIngredientFilter>
+      <thingDefs>
+        <li>Shield_Kite</li>
+      </thingDefs>
+      <specialFiltersToDisallow>
+        <li MayRequire="xeonovadan.rimworldfavourites">RimworldFavourites_AllowFavourited</li>
+      </specialFiltersToDisallow>
+    </defaultIngredientFilter>
+    <products>
+      <Kindling>4</Kindling>
+    </products>
+  </RecipeDef>
+  <RecipeDef>
+    <defName>HSKWWR_KiteShieldCharcoal</defName>
+    <label>char kite shields into charcoal</label>
+    <description>Recycle one of the eligible shields to produce 2 charcoal.</description>
+    <jobString>Charring shield into charcoal.</jobString>
+    <workAmount>360</workAmount>
+    <workSpeedStat>SmeltingSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Smelt</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <workSkillLearnFactor>0.25</workSkillLearnFactor>
+    <researchPrerequisite>Craft_B1</researchPrerequisite>
+    <recipeUsers>
+      <li>Kiln</li>
+    </recipeUsers>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Shield_Kite</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Shield_Kite</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <defaultIngredientFilter>
+      <thingDefs>
+        <li>Shield_Kite</li>
+      </thingDefs>
+      <specialFiltersToDisallow>
+        <li MayRequire="xeonovadan.rimworldfavourites">RimworldFavourites_AllowFavourited</li>
+      </specialFiltersToDisallow>
+    </defaultIngredientFilter>
+    <products>
+      <Charcoal>2</Charcoal>
+    </products>
+  </RecipeDef>
 </Defs>

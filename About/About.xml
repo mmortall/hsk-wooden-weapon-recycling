@@ -3,11 +3,11 @@
   <name>Wooden Weapon Recycling (HSK)</name>
   <author>mmortall</author>
   <packageId>mmortall.hsk.woodenweaponrecycling</packageId>
-  <modVersion>1.1.1</modVersion>
+  <modVersion>1.2.0</modVersion>
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
-  <description>Recycle selected wooden weapons into firewood or charcoal. Salvage components from bows and crossbows, or recover firewood and metal from spears.</description>
+  <description>Recycle selected wooden weapons and shields into firewood or charcoal. Salvage components from bows and crossbows, or recover firewood and metal from spears.</description>
   <modDependencies>
     <li>
       <packageId>skyarkhangel.HSK</packageId>
