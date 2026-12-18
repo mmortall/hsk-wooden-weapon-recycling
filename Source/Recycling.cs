@@ -93,8 +93,9 @@ public static class Recycling
         var material = Material(item, Charring(recipeDef));
         if (material.count < 4) return;
         bool saw = recipeDef.defName == "HSKWWR_Dismantle";
+        // Charring returns half the wood cost as charcoal; dismantling returns firewood.
         int fuel = Fuel(item, material.count);
-        var output = new List<Thing> { Stack(recipeDef.products[0].thingDef, saw ? fuel : Math.Max(1, fuel / 2)) };
+        var output = new List<Thing> { Stack(recipeDef.products[0].thingDef, saw ? fuel : Math.Max(1, material.count / 2)) };
         if (saw)
         {
             int amount = material.count / 4;

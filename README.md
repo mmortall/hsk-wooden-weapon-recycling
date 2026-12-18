@@ -7,7 +7,7 @@ Extract HSK-WoodenWeaponRecycling from [Releases](https://github.com/mmortall/hs
 ## Orders
 
 - **Hand sawmill → Bills → Add bill → Dismantle wooden items** requires Craft_0. Recover 25% of the wood cost rounded down, plus 1–4 firewood. A kite shield made with 50 bamboo planks returns 12 bamboo planks and 4 firewood.
-- **Kiln → Bills → Add bill → Char wooden items** requires Craft_B1. Receive 1–2 charcoal. No wood survives.
+- **Kiln → Bills → Add bill → Char wooden items** requires Craft_B1. Receive charcoal equal to half the wood cost, rounded down: a 60-wood short bow gives 30. No wood survives.
 - Use **Details** to select items, quality and hit points. Clear all first to make a shield-only bill. Existing orders retain their earlier yields. Create a new sawmill bill to recover wood.
 
 Clubs, short bows, recurve bows, greatbows, three crossbow models, crude shields and kite shields start enabled. Other eligible items require opt-in. Allowing everything includes valuables and tents. Fabric, leather and shield metal are lost.
