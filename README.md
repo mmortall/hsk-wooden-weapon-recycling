@@ -1,39 +1,23 @@
 # Wooden Weapon Recycling (HSK)
 
-[Описание и установка на русском](README.ru.md)
+[Инструкция на русском](README.ru.md)
 
-A standalone XML add-on for RimWorld 1.7 with Hardcore SK. It adds recycling orders for selected wooden weapons and recovers firewood when HSK smelts a spear.
+Extract HSK-WoodenWeaponRecycling from [Releases](https://github.com/mmortall/hsk-wooden-weapon-recycling/releases) into RimWorld/Mods. For RimWorld 1.7, enable Harmony, Core SK and Core SK - Core Module. Load this mod after them and HSK More Balance if installed. Version 1.3.0 requires the included Assemblies folder.
 
-## Install
+## Orders
 
-1. Download the ZIP from [Releases](https://github.com/mmortall/hsk-wooden-weapon-recycling/releases).
-2. Extract the `HSK-WoodenWeaponRecycling` folder into RimWorld's `Mods` folder.
-3. Enable **Wooden Weapon Recycling (HSK)** after **Core SK** and **Core SK - Core Module**.
+- **Hand sawmill → Bills → Add bill → Dismantle wooden items** requires Craft_0. Recover 25% of the wood cost rounded down, plus 1–4 firewood. A kite shield made with 50 bamboo planks returns 12 bamboo planks and 4 firewood.
+- **Kiln → Bills → Add bill → Char wooden items** requires Craft_B1. Receive 1–2 charcoal. No wood survives.
+- Use **Details** to select items, quality and hit points. Clear all first to make a shield-only bill. Existing orders retain their earlier yields. Create a new sawmill bill to recover wood.
 
-Recipes are available in English and Russian.
+Clubs, short bows, recurve bows, greatbows, three crossbow models, crude shields and kite shields start enabled. Other eligible items require opt-in. Allowing everything includes valuables and tents. Fabric, leather and shield metal are lost.
 
-## Recipes
+Both orders recover one component of each primitive or industrial type costing more than one for that model. Yields use current definition costs and the item's material, regardless of condition. Fixed wood costs also count, including 20 logs on a rimmed shield. Eligible items are finished portable goods. Raw materials, buildings, unfinished items and entirely metal shields are excluded. Kartonium items can only be charred: the sawmill order skips them. Spears retain standard HSK smelting with additional firewood from the shaft.
 
-The hand sawmill unlocks firewood orders with HSK research `Craft_0`. The kiln unlocks charcoal orders with `Craft_B1`.
+## Build
 
-| Weapon | Firewood or charcoal | Recovered parts |
-| --- | --- | --- |
-| Club, short bow, recurve bow | 3 firewood or 1 charcoal | |
-| Greatbow | 4 firewood or 2 charcoal | 1 primitive component |
-| Crossbow, arbalest, Scorpion crossbow | 4 firewood or 2 charcoal | 1 primitive component, with conditional industrial salvage |
-| Crude shield | 2 firewood or 1 charcoal | |
-| Kite shield | 4 firewood or 2 charcoal | |
-
-Crossbow recycling also returns 1 industrial component when each of the three supported crossbow models costs more than one industrial component to craft. HSK More Balance can add these costs.
-
-HSK determines the materials each weapon can be made from. Supported weapon models work with their allowed wood variants, including bamboo and redwood.
-
-For spears, use the standard HSK weapon-smelting order. It retains HSK's recovery of the original metal and also returns generic firewood from the shaft. HSK's normal smelting rules determine the final quantities.
-
-## In-game validation
-
-Version 1.1.0 was tested on RimWorld 1.7.5028 rev893 with HSK in a separate Russian-language save. All six woodworking orders completed. A bamboo short bow yielded 1 charcoal. A redwood crossbow yielded 4 firewood and both components in a profile with HSK More Balance. Two intact copper spears yielded 4 copper and 1 firewood each. A spear at half condition yielded 2 copper and 1 firewood. For 1.1.1, the industrial salvage condition was checked against base and modified crafting costs using XML fixtures.
+Run `dotnet build Source/WWR.csproj -c Release -p:GameDir="PATH_TO_RIMWORLD"` with .NET 10 SDK and Harmony in Mods/Harmony. Copy WWR.dll from Source/bin/Release/net10.0 to Assemblies.
 
 ## Credits
 
-The add-on is by **mmortall**. [Hardcore SK](https://github.com/HardcoreSK/Hardcore-SK) provides the underlying weapons, materials, workstations, and smelting behavior. RimWorld is by Ludeon Studios.
+The add-on is by **mmortall**. [Hardcore SK](https://github.com/HardcoreSK/Hardcore-SK) provides the underlying items, materials, workstations and smelting behavior. RimWorld is by Ludeon Studios.

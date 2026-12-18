@@ -30,4 +30,10 @@
   <HSKWWR_KiteShieldCharcoal.label>Получить древесный уголь (каплевидный щит)</HSKWWR_KiteShieldCharcoal.label>
   <HSKWWR_KiteShieldCharcoal.description>Перерабатывает деревянные щиты (каплевидный щит). Выход — 2 ед. топлива (древесный уголь).</HSKWWR_KiteShieldCharcoal.description>
   <HSKWWR_KiteShieldCharcoal.jobString>Пережигает щит в древесный уголь.</HSKWWR_KiteShieldCharcoal.jobString>
+  <HSKWWR_Dismantle.label>разобрать деревянные изделия</HSKWWR_Dismantle.label>
+  <HSKWWR_Dismantle.description>Возвращает четверть исходной древесины с округлением вниз, дрова и часть комплектующих. Выберите предметы в настройках задания.</HSKWWR_Dismantle.description>
+  <HSKWWR_Dismantle.jobString>Разбирает деревянное изделие.</HSKWWR_Dismantle.jobString>
+  <HSKWWR_Carbonize.label>пережечь деревянные изделия на уголь</HSKWWR_Carbonize.label>
+  <HSKWWR_Carbonize.description>Даёт древесный уголь и часть комплектующих. Выберите предметы в настройках задания.</HSKWWR_Carbonize.description>
+  <HSKWWR_Carbonize.jobString>Пережигает деревянное изделие на уголь.</HSKWWR_Carbonize.jobString>
 </LanguageData>

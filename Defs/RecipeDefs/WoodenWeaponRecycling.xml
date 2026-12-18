@@ -12,9 +12,6 @@
     <workSkill>Crafting</workSkill>
     <workSkillLearnFactor>0.25</workSkillLearnFactor>
     <researchPrerequisite>Craft_0</researchPrerequisite>
-    <recipeUsers>
-      <li>TableSawmillHand</li>
-    </recipeUsers>
     <ingredients>
       <li>
         <filter>
@@ -60,9 +57,6 @@
     <workSkill>Crafting</workSkill>
     <workSkillLearnFactor>0.25</workSkillLearnFactor>
     <researchPrerequisite>Craft_B1</researchPrerequisite>
-    <recipeUsers>
-      <li>Kiln</li>
-    </recipeUsers>
     <ingredients>
       <li>
         <filter>
@@ -108,9 +102,6 @@
     <workSkill>Crafting</workSkill>
     <workSkillLearnFactor>0.25</workSkillLearnFactor>
     <researchPrerequisite>Craft_0</researchPrerequisite>
-    <recipeUsers>
-      <li>TableSawmillHand</li>
-    </recipeUsers>
     <ingredients>
       <li>
         <filter>
@@ -151,9 +142,6 @@
     <workSkill>Crafting</workSkill>
     <workSkillLearnFactor>0.25</workSkillLearnFactor>
     <researchPrerequisite>Craft_B1</researchPrerequisite>
-    <recipeUsers>
-      <li>Kiln</li>
-    </recipeUsers>
     <ingredients>
       <li>
         <filter>
@@ -194,9 +182,6 @@
     <workSkill>Crafting</workSkill>
     <workSkillLearnFactor>0.25</workSkillLearnFactor>
     <researchPrerequisite>Craft_0</researchPrerequisite>
-    <recipeUsers>
-      <li>TableSawmillHand</li>
-    </recipeUsers>
     <ingredients>
       <li>
         <filter>
@@ -243,9 +228,6 @@
     <workSkill>Crafting</workSkill>
     <workSkillLearnFactor>0.25</workSkillLearnFactor>
     <researchPrerequisite>Craft_B1</researchPrerequisite>
-    <recipeUsers>
-      <li>Kiln</li>
-    </recipeUsers>
     <ingredients>
       <li>
         <filter>
@@ -292,9 +274,6 @@
     <workSkill>Crafting</workSkill>
     <workSkillLearnFactor>0.25</workSkillLearnFactor>
     <researchPrerequisite>Craft_0</researchPrerequisite>
-    <recipeUsers>
-      <li>TableSawmillHand</li>
-    </recipeUsers>
     <ingredients>
       <li>
         <filter>
@@ -334,9 +313,6 @@
     <workSkill>Crafting</workSkill>
     <workSkillLearnFactor>0.25</workSkillLearnFactor>
     <researchPrerequisite>Craft_B1</researchPrerequisite>
-    <recipeUsers>
-      <li>Kiln</li>
-    </recipeUsers>
     <ingredients>
       <li>
         <filter>
@@ -376,9 +352,6 @@
     <workSkill>Crafting</workSkill>
     <workSkillLearnFactor>0.25</workSkillLearnFactor>
     <researchPrerequisite>Craft_0</researchPrerequisite>
-    <recipeUsers>
-      <li>TableSawmillHand</li>
-    </recipeUsers>
     <ingredients>
       <li>
         <filter>
@@ -418,9 +391,6 @@
     <workSkill>Crafting</workSkill>
     <workSkillLearnFactor>0.25</workSkillLearnFactor>
     <researchPrerequisite>Craft_B1</researchPrerequisite>
-    <recipeUsers>
-      <li>Kiln</li>
-    </recipeUsers>
     <ingredients>
       <li>
         <filter>
@@ -446,6 +416,102 @@
     </defaultIngredientFilter>
     <products>
       <Charcoal>2</Charcoal>
+    </products>
+  </RecipeDef>
+  <RecipeDef>
+    <defName>HSKWWR_Dismantle</defName>
+    <label>dismantle wooden items</label>
+    <description>Recover a quarter of the original wood (rounded down), firewood and eligible parts. Select items in Details.</description>
+    <jobString>Dismantling a wooden item.</jobString>
+    <workAmount>140</workAmount>
+    <workSpeedStat>SmithingSpeed</workSpeedStat>
+    <effectWorking>MakeWoodPlanks_Hand</effectWorking>
+    <soundWorking>Recipe_MakeWoodPlanks_Hand</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <workSkillLearnFactor>0.25</workSkillLearnFactor>
+    <researchPrerequisite>Craft_0</researchPrerequisite>
+    <recipeUsers>
+      <li>TableSawmillHand</li>
+    </recipeUsers>
+    <ingredients>
+      <li>
+        <filter Class="HSKWWR.WoodFilter">
+          <thingDefs>
+            <li>MeleeWeapon_Club</li>
+            <li>Bow_Short</li>
+            <li>Bow_Recurve</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter Class="HSKWWR.WoodFilter">
+      <thingDefs>
+        <li>MeleeWeapon_Club</li>
+        <li>Bow_Short</li>
+        <li>Bow_Recurve</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <defaultIngredientFilter>
+      <thingDefs>
+        <li>MeleeWeapon_Club</li>
+        <li>Bow_Short</li>
+        <li>Bow_Recurve</li>
+      </thingDefs>
+      <specialFiltersToDisallow>
+        <li MayRequire="xeonovadan.rimworldfavourites">RimworldFavourites_AllowFavourited</li>
+      </specialFiltersToDisallow>
+    </defaultIngredientFilter>
+    <products>
+      <Kindling>1</Kindling>
+    </products>
+  </RecipeDef>
+  <RecipeDef>
+    <defName>HSKWWR_Carbonize</defName>
+    <label>char wooden items</label>
+    <description>Recover charcoal and eligible parts. Select items in Details.</description>
+    <jobString>Charring a wooden item.</jobString>
+    <workAmount>280</workAmount>
+    <workSpeedStat>SmeltingSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Smelt</soundWorking>
+    <workSkill>Crafting</workSkill>
+    <workSkillLearnFactor>0.25</workSkillLearnFactor>
+    <researchPrerequisite>Craft_B1</researchPrerequisite>
+    <recipeUsers>
+      <li>Kiln</li>
+    </recipeUsers>
+    <ingredients>
+      <li>
+        <filter Class="HSKWWR.CharFilter">
+          <thingDefs>
+            <li>MeleeWeapon_Club</li>
+            <li>Bow_Short</li>
+            <li>Bow_Recurve</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter Class="HSKWWR.CharFilter">
+      <thingDefs>
+        <li>MeleeWeapon_Club</li>
+        <li>Bow_Short</li>
+        <li>Bow_Recurve</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <defaultIngredientFilter>
+      <thingDefs>
+        <li>MeleeWeapon_Club</li>
+        <li>Bow_Short</li>
+        <li>Bow_Recurve</li>
+      </thingDefs>
+      <specialFiltersToDisallow>
+        <li MayRequire="xeonovadan.rimworldfavourites">RimworldFavourites_AllowFavourited</li>
+      </specialFiltersToDisallow>
+    </defaultIngredientFilter>
+    <products>
+      <Charcoal>1</Charcoal>
     </products>
   </RecipeDef>
 </Defs>
